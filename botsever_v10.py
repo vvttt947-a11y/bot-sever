@@ -239,7 +239,7 @@ class _AnsiStyle:
 Fore = _AnsiFore()
 Style = _AnsiStyle()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8344831081:AAFdrGdOnkLFi0CyzY6N1UQC2Jab0nWVutU").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8344831081:AAGTSQEhvpWRHNYVerth9YEZt5FsyaVGYRY").strip()
 SHOP_VIP_ACTIVATION_WEBHOOK_URL = os.getenv("SHOP_VIP_ACTIVATION_WEBHOOK_URL", "https://keyvip-sever1.onrender.com").strip()
 SHOP_VIP_ACTIVATION_WEBHOOK_SECRET = os.getenv("VIP_ACTIVATION_WEBHOOK_SECRET", "VANBAOTOOL").strip()
 POLL_TIMEOUT = 25
